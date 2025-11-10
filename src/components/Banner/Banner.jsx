@@ -2,9 +2,10 @@ import React, { useEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import banner from "../../assets/women/women2.jpg";
-import { FiLock } from "react-icons/fi";
-import { GiFruitBowl } from "react-icons/gi";
-import { FaHelicopter } from "react-icons/fa";
+import { FiLock } from "react-icons/fi"; // Quality Products
+import { TbTruckDelivery } from "react-icons/tb"; // Fast Delivery
+import { MdPayment } from "react-icons/md"; // Easy Payment Method
+import { MdLocalOffer } from "react-icons/md"; // Get Offers
 
 const Banner = () => {
   useEffect(() => {
@@ -60,30 +61,34 @@ const Banner = () => {
         </p>
 
         <div className="flex flex-col gap-6 mt-4 pl-2">
+          {/* Quality Products */}
           <div className="flex items-center gap-4">
             <span className="bg-purple-100 rounded-full w-[50px] h-[50px] flex items-center justify-center">
-              <FiLock className="text-2xl" />
+              <FiLock className="text-2xl text-black" />
             </span>
-            <span className="text-lg">Quality Products</span>
+            <span className="text-lg">Secure & Trusted Shopping</span>
           </div>
 
+          {/* Fast Delivery */}
           <div className="flex items-center gap-4">
             <span className="bg-yellow-100 rounded-full w-[50px] h-[50px] flex items-center justify-center">
-              <GiFruitBowl className="text-2xl" />
+              <TbTruckDelivery className="text-2xl text-black" />
             </span>
             <span className="text-lg">Fast Delivery</span>
           </div>
 
+          {/* Easy Payment */}
           <div className="flex items-center gap-4">
             <span className="bg-green-100 rounded-full w-[50px] h-[50px] flex items-center justify-center">
-              <FaHelicopter className="text-2xl" />
+              <MdPayment className="text-2xl text-black" />
             </span>
-            <span className="text-lg">Easy Payment method</span>
+            <span className="text-lg">Easy Payment Method</span>
           </div>
 
+          {/* Get Offers */}
           <div className="flex items-center gap-4">
-            <span className="bg-yellow-100 rounded-full w-[50px] h-[50px] flex items-center justify-center">
-              <FaHelicopter className="text-2xl" />
+            <span className="bg-orange-100 rounded-full w-[50px] h-[50px] flex items-center justify-center">
+              <MdLocalOffer className="text-2xl text-black" />
             </span>
             <span className="text-lg">Get Offers</span>
           </div>

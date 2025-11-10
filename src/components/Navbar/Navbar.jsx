@@ -57,26 +57,6 @@ const Navbar = () => {
                 className="w-10 bg-white px-2 py-1 rounded-lg"
               />
             </div>
-
-            {/* Theme Toggle */}
-            <div className="relative h-12 w-12 flex items-center justify-center">
-              <img
-                src={lighbutton}
-                alt="light"
-                className={`w-10 cursor-pointer ${
-                  isDark ? "hidden" : "block"
-                }`}
-                onClick={() => setIsDark(true)}
-              />
-              <img
-                src={darkbutton}
-                alt="dark"
-                className={`w-10 cursor-pointer ${
-                  isDark ? "block" : "hidden"
-                }`}
-                onClick={() => setIsDark(false)}
-              />
-            </div>
           </div>
         </div>
 
@@ -86,7 +66,7 @@ const Navbar = () => {
             menuOpen ? "block" : "hidden"
           } md:block bg-white shadow-inner transition-all duration-300`}
         >
-          <ul className="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8 py-4 text-md font-medium overflow-x-auto whitespace-nowrap">
+          <ul className="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8 py-4 text-md font-medium whitespace-nowrap overflow-visible">
             <li>
               <a href="#" className="hover:text-orange-500">
                 Home
@@ -113,37 +93,37 @@ const Navbar = () => {
               </a>
             </li>
 
-            {/* Dropdown Section */}
+            {/* ===== Dropdown Section ===== */}
             <li className="group relative">
-              <a href="#" className="flex items-center gap-1">
+              <button className="flex items-center gap-1 focus:outline-none">
                 <p className="hover:text-orange-500">Trending</p>
                 <FaCaretDown className="text-xl text-gray-400 mt-1 transition-all duration-300 group-hover:rotate-180" />
-              </a>
-              <div className="hidden md:absolute md:left-0 top-full pt-2 group-hover:block z-50">
-                <div className="flex flex-col gap-2 shadow-lg p-2 bg-white rounded-lg">
-                  <a
-                    href="#"
-                    className="hover:text-orange-500 px-2 py-1 hover:bg-gray-100 rounded"
-                  >
-                    Trending Products
-                  </a>
-                  <a
-                    href="#"
-                    className="hover:text-orange-500 px-2 py-1 hover:bg-gray-100 rounded"
-                  >
-                    Best Selling
-                  </a>
-                  <a
-                    href="#"
-                    className="hover:text-orange-500 px-2 py-1 hover:bg-gray-100 rounded"
-                  >
-                    Top Rated
-                  </a>
-                </div>
+              </button>
+
+              {/* Dropdown */}
+              <div className="absolute left-0 top-full hidden group-hover:flex flex-col gap-2 shadow-lg p-2 bg-white rounded-lg z-50 min-w-[180px]">
+                <a
+                  href="#"
+                  className="hover:text-orange-500 px-2 py-1 hover:bg-gray-100 rounded"
+                >
+                  Trending Products
+                </a>
+                <a
+                  href="#"
+                  className="hover:text-orange-500 px-2 py-1 hover:bg-gray-100 rounded"
+                >
+                  Best Selling
+                </a>
+                <a
+                  href="#"
+                  className="hover:text-orange-500 px-2 py-1 hover:bg-gray-100 rounded"
+                >
+                  Top Rated
+                </a>
               </div>
             </li>
 
-            {/* Mobile Only Search + Icons */}
+            {/* ===== Mobile Only Search + Icons ===== */}
             <div className="md:hidden flex flex-col gap-4 mt-4 items-center">
               {/* Search */}
               <div className="relative group w-[90%] max-w-[320px]">
