@@ -123,7 +123,7 @@ const Navbar = () => {
               </div>
             </li>
 
-            {/* ===== Mobile Only Search + Icons ===== */}
+            {/* ===== Mobile Only Search + Icons (no dark mode button) ===== */}
             <div className="md:hidden flex flex-col gap-4 mt-4 items-center">
               {/* Search */}
               <div className="relative group w-[90%] max-w-[320px]">
@@ -139,18 +139,12 @@ const Navbar = () => {
                 />
               </div>
 
-              {/* Cart & Theme Toggle */}
+              {/* Cart only (dark mode removed) */}
               <div className="flex gap-6">
                 <img
                   src={cart}
                   alt="cart"
                   className="w-10 bg-white px-2 py-1 rounded-lg"
-                />
-                <img
-                  src={isDark ? darkbutton : lighbutton}
-                  alt="mode"
-                  className="w-10 cursor-pointer"
-                  onClick={() => setIsDark(!isDark)}
                 />
               </div>
             </div>
